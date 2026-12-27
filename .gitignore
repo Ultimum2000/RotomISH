@@ -1,0 +1,6 @@
+build/
+build-debug/
+dist/
+driver/MacKernelSDK/
+.DS_Store
+._*

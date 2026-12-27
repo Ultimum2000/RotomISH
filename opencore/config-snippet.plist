@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Not a complete config.plist. Copy each entry into the array of the same name in yours.
+     Kernel > Add: put it after the VoodooPS2 and VoodooI2C entries. -->
+<plist version="1.0">
+<dict>
+	<key>ACPI</key>
+	<dict>
+		<key>Add</key>
+		<array>
+			<dict>
+				<key>Comment</key><string>RotomISH fold switch</string>
+				<key>Enabled</key><true/>
+				<key>Path</key><string>SSDT-TBSW.aml</string>
+			</dict>
+		</array>
+		<key>Patch</key>
+		<array>
+			<dict>
+				<key>Base</key><string></string>
+				<key>BaseSkip</key><integer>0</integer>
+				<key>Comment</key><string>_Q30 to XQ30, needs SSDT-TBSW</string>
+				<key>Count</key><integer>1</integer>
+				<key>Enabled</key><true/>
+				<key>Find</key><data>X1EzMA==</data>
+				<key>Limit</key><integer>0</integer>
+				<key>Mask</key><data></data>
+				<key>OemTableId</key><data>VEFCTEVUUEM=</data>
+				<key>Replace</key><data>WFEzMA==</data>
+				<key>ReplaceMask</key><data></data>
+				<key>Skip</key><integer>0</integer>
+				<key>TableLength</key><integer>0</integer>
+				<key>TableSignature</key><data>U1NEVA==</data>
+			</dict>
+			<dict>
+				<key>Base</key><string></string>
+				<key>BaseSkip</key><integer>0</integer>
+				<key>Comment</key><string>_Q31 to XQ31, needs SSDT-TBSW</string>
+				<key>Count</key><integer>1</integer>
+				<key>Enabled</key><true/>
+				<key>Find</key><data>X1EzMQ==</data>
+				<key>Limit</key><integer>0</integer>
+				<key>Mask</key><data></data>
+				<key>OemTableId</key><data>VEFCTEVUUEM=</data>
+				<key>Replace</key><data>WFEzMQ==</data>
+				<key>ReplaceMask</key><data></data>
+				<key>Skip</key><integer>0</integer>
+				<key>TableLength</key><integer>0</integer>
+				<key>TableSignature</key><data>U1NEVA==</data>
+			</dict>
+		</array>
+	</dict>
+	<key>Kernel</key>
+	<dict>
+		<key>Add</key>
+		<array>
+			<dict>
+				<key>Arch</key><string>x86_64</string>
+				<key>BundlePath</key><string>RotomISH.kext</string>
+				<key>Comment</key><string>Sensor hub, light sensor and fold switch</string>
+				<key>Enabled</key><true/>
+				<key>ExecutablePath</key><string>Contents/MacOS/RotomISH</string>
+				<key>MaxKernel</key><string></string>
+				<key>MinKernel</key><string>25.0.0</string>
+				<key>PlistPath</key><string>Contents/Info.plist</string>
+			</dict>
+		</array>
+	</dict>
+</dict>
+</plist>
