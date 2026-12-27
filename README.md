@@ -31,6 +31,10 @@ Tested on one G8 with macOS Tahoe 26.7.2 and OpenCore 1.0.8. Keep a bootable rec
 
 The on-screen keyboard does not open by itself in every app, because not every app tells macOS that a text field was tapped. Open it from the menu bar there.
 
+## Known issues
+
+- **"Rotation failed" although the screen turned (app 0.4.1).** If a turn takes longer than 2.5 seconds, the app reports a failure and switches auto-rotate off. Turn auto-rotate back on in the menu bar panel. A fix is planned for the next app version.
+
 ## Hardware boundary
 
 The driver checks PCI 8086:A0FC, subsystem 103C:8720, revision 20 hex and model-specific HID layouts. Even another Tiger Lake convertible may need different tables and reports. The fold switch relies on HP’s TABLETPC SSDT. VoodooPS2 and VoodooI2C with VoodooI2CHID supply the input devices. The companion builds for both Intel and Apple silicon. The driver is Intel-only and targets macOS 26.5 or later.
