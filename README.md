@@ -23,10 +23,10 @@ Tested on one G8 with macOS Tahoe 26.7.2 and OpenCore 1.0.8. Keep a bootable rec
 | Works on the test machine | Not tested yet |
 |---|---|
 | Loading at boot, and light, motion and lid angle readings with no dropped samples | Lid angle in flat, tent and tablet position (only the open laptop position was compared) |
-| All three readings after a three-hour hibernate | Many sleep and wake cycles |
+| All three readings after a three-hour hibernate | Many sleep and wake cycles, and rotation to the other side or upside down (tent) |
 | macOS automatic brightness, also after waking | The BIOS setting "Automatic Keyboard Backlit" together with this driver |
 | Folding to tablet and back, with the built-in keyboard and trackpad going off and on | The debug driver on real hardware, and going back to an older driver |
-| Screen rotation | The **Allow** button in everyday use |
+| Screen rotation to one sideways position and back, folded and unfolded | The **Allow** button in everyday use |
 | The on-screen keyboard with direct touch | Other laptops, BIOS versions and macOS versions |
 
 The on-screen keyboard does not open by itself in every app, because not every app tells macOS that a text field was tapped. Open it from the menu bar there.
